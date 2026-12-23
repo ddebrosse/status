@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.vilt-group.com.ico",
     "slug": "corporate-site",
     "status": "down",
-    "uptime": "99.83%",
-    "uptimeDay": "98.98%",
-    "uptimeWeek": "96.30%",
-    "uptimeMonth": "99.15%",
-    "uptimeYear": "99.58%",
+    "uptime": "99.82%",
+    "uptimeDay": "93.78%",
+    "uptimeWeek": "95.56%",
+    "uptimeMonth": "98.98%",
+    "uptimeYear": "99.57%",
     "time": 453,
     "timeDay": 531,
     "timeWeek": 411,
@@ -31,7 +31,7 @@
       "2026-07-29": 169,
       "2026-08-08": 85,
       "2026-12-21": 358,
-      "2026-12-23": 15
+      "2026-12-23": 89
     }
   },
   {
@@ -41,10 +41,10 @@
     "slug": "athena",
     "status": "down",
     "uptime": "99.82%",
-    "uptimeDay": "99.32%",
-    "uptimeWeek": "96.39%",
-    "uptimeMonth": "99.17%",
-    "uptimeYear": "99.58%",
+    "uptimeDay": "94.12%",
+    "uptimeWeek": "95.65%",
+    "uptimeMonth": "99.00%",
+    "uptimeYear": "99.57%",
     "time": 813,
     "timeDay": 1265,
     "timeWeek": 967,
@@ -67,7 +67,7 @@
       "2026-08-08": 80,
       "2026-08-11": 58,
       "2026-12-21": 354,
-      "2026-12-23": 10
+      "2026-12-23": 85
     }
   },
   {
@@ -76,11 +76,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/zeus.vilt-group.com.ico",
     "slug": "zeus",
     "status": "down",
-    "uptime": "84.67%",
-    "uptimeDay": "93.61%",
-    "uptimeWeek": "95.63%",
-    "uptimeMonth": "98.99%",
-    "uptimeYear": "99.41%",
+    "uptime": "84.66%",
+    "uptimeDay": "88.41%",
+    "uptimeWeek": "94.88%",
+    "uptimeMonth": "98.82%",
+    "uptimeYear": "99.39%",
     "time": 1492,
     "timeDay": 490,
     "timeWeek": 1476,
@@ -108,7 +108,7 @@
       "2026-08-11": 53,
       "2026-09-14": 198,
       "2026-12-21": 349,
-      "2026-12-23": 92
+      "2026-12-23": 167
     }
   },
   {
@@ -121,7 +121,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "82.33%",
+    "uptimeYear": "82.32%",
     "time": 1799,
     "timeDay": 990,
     "timeWeek": 773,
@@ -154,7 +154,7 @@
       "2026-06-29": 188,
       "2026-08-08": 70,
       "2026-08-11": 48,
-      "2026-12-23": 271,
+      "2026-12-23": 346,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
